@@ -1,0 +1,4 @@
+interface:
+  display_name: "UniLab 软件离线测试与回归"
+  short_description: "设计隔离回归，按需核对 JUnit 需求映射或整轮必测项、漏测与进程状态"
+  default_prompt: "用 $unilab-offline-testing 检查本轮 JUnit 报告，分别列出需求覆盖、清单漏测和映射外失败。"

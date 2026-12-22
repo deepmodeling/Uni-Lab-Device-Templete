@@ -1,0 +1,4 @@
+interface:
+  display_name: "UniLab 跨模块故障诊断"
+  short_description: "复核单文件事件归属或多来源日志时间线，定位异常范围与待补证据"
+  default_prompt: "用 $unilab-troubleshooting 对照界面和服务日志，定位同一请求首次异常及需要核实的环节。"

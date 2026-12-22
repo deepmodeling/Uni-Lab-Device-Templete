@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+.env
+*.pkl
+unilabos_data/
+.history/
+.claude/state/
+.impeccable/review/
+*.bak[0-9]*
+.pytest_cache/
